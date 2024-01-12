@@ -4,7 +4,7 @@
 
 La empresa Terracor bla bla bla
 
-- LA empresa Terracor adquiere el sistema de venta de lotes de la empresa [OrangeGroup](https://orangegroup.com.bo/)
+- La empresa Terracor adquiere el sistema de venta de lotes de la empresa [OrangeGroup](https://orangegroup.com.bo/)
 - El trato del sistema es el siguiente.
 - La empresa Terracor no es dueña del sistema, solamente paga una licencia mensual de uso.
 - Costo de la licencia: xx $us
