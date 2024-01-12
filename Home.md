@@ -40,7 +40,13 @@ Investigacion y resultados obtenidos en la misma.
 - En la pagina tiene integracion con multipagos.
 - Hablando con Ruddy Vargas nos envió la url de el sistema que utilizan puedes verla [terracor.sistemas.com.bo](https://terracor.sistemas.com.bo/).
 - Utilizan un sistema para manejar la empresa, no son dueños del sistema, alquilan el sistema a la empresa [OrangeGroup](https://orangegroup.com.bo/).
-- Despues de saber esto nos comunicamos con 
+- Despues de saber esto nos comunicamos con Marco de Orange que nos deribó con Jhoel.
+
+### 12/01/2024
+- Jhoel nos explicó que no son propietarios del sistema que utilizan, es alquilado, por lo tanto es imposible que nos den acceso a sus servidores.
+- Jhoel me dice que para comunicarnos con sus sistema es madiante API.
+- Se le pregunta a Jhoel si tenemos APIS disponibles.
+- Jhoel nos pide enviar un correo para que nos den acceso a las APIS donde este copiado el dueño.
 
 ## Propuesta
 
