@@ -28,6 +28,18 @@ Investigacion y resultados obtenidos en la misma.
 |TI|Ricardo Paz Demiquel|+59175395848|rickypazd@icloud.com|
 |TI|Roy Ruddy Paz Demiquel|+59175666929|ruddypazd@gmail.com|
 
+### 11/01/2024
+
+- Se realizó la primer reunion.
+- Se obtivieron los numeros de telefonos.
+- Se investiga como manejan su sistema.
+- Terracor tiene una pagina web que puedes ver [terracor.com.bo](https://terracor.com.bo/).
+- No sabemos quien desarrolló la pagina web.
+- En la pagina tiene integracion con multipagos.
+- Hablando con Ruddy Vargas nos envió la url de el sistema que utilizan puedes verla [terracor.sistemas.com.bo](https://terracor.sistemas.com.bo/).
+- Utilizan un sistema para manejar la empresa, no son dueños del sistema, alquilan el sistema a la empresa [OrangeGroup](https://orangegroup.com.bo/).
+- Despues de saber esto nos comunicamos con 
+
 ## Propuesta
 
 
