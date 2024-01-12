@@ -47,6 +47,8 @@ Investigacion y resultados obtenidos en la misma.
 - Jhoel me dice que para comunicarnos con sus sistema es madiante API.
 - Se le pregunta a Jhoel si tenemos APIS disponibles.
 - Jhoel nos pide enviar un correo para que nos den acceso a las APIS donde este copiado el dueño.
+- Se envió el correo.
+![Screenshot from 2024-01-12 14-00-41](https://github.com/Terracor-Bolivia/.github/assets/7370358/4896c18e-c9d2-4572-8eeb-d2a5d421bde0)
 
 ## Propuesta
 
