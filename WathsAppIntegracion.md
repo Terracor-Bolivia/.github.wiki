@@ -4,9 +4,10 @@ Estamos iniciando una integración con el sistema de terracor.
 
 En este grupo nos encontramos todos los participantes de la integración.
 
+
 Al realizar la anterior integración con multipagos se habilitaron unos endpoints para acceder a sus servicios.
 
-Para obtener una integración completa con nuestra app serán necesarios varios *servicios* entre ellos los que se utilizaron con multipagos.
+Para obtener una integración completa con nuestra app serán necesarios varios *Endpoints* entre ellos los que se utilizaron con multipagos.
 
 *Lista de servicios*
 
