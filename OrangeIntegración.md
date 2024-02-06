@@ -118,3 +118,17 @@ curl -X POST https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/
 - ⚠️ *Listado de productos y servicios con su precio y caracteristicas:*  Un endpont para  los productos y servicios  que tenemos para ofrecer a nuestros clientes, como lotes, casas, limpieza de casa, etc...
 - ⛔ *Planimetria*: Si es posible un endpont para obtener la planimetria de los terrenos disponibles u otras caracteristicas (Explicar como funciona).
 - ⚠️ *Compra de terreno o servicio*: Es necesiario un endpont para registrar la compra en el sistema Orange.
+
+
+Para los servicios extras ellos solo manejan un formulario
+
+![Untitled](https://github.com/Terracor-Bolivia/.github/assets/7370358/a40232d2-1832-4a65-98fc-a0f97a38f40a)
+
+Es por esto que necesitamos dos servicios para registrar los servicios jaja:
+
+❓Registro de clientes (Precio api)
+❓Listado de terrenos (Precio api)
+❓Compra de terreno (Precio api)
+❓LIstado de tipo producto (Precio api)
+❓Registro de  producto (Precio api)
+
