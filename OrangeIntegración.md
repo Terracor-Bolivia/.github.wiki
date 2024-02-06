@@ -126,9 +126,9 @@ Para los servicios extras ellos solo manejan un formulario
 
 Es por esto que necesitamos dos servicios para registrar los servicios jaja:
 
-❓Registro de clientes (Precio api)
-❓Listado de terrenos (Precio api)
-❓Compra de terreno (Precio api)
-❓LIstado de tipo producto (Precio api)
-❓Registro de  producto (Precio api)
+- ❓Registro de clientes (Precio api)
+- ❓Listado de terrenos (Precio api)
+- ❓Compra de terreno (Precio api)
+- ❓LIstado de tipo producto (Precio api)
+- ❓Registro de  producto (Precio api)
 
