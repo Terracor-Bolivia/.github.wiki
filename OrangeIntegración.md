@@ -112,7 +112,7 @@ curl -X POST https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/
 
 ```
 
-# Cotizacion de servicios nuevos.
+## Cotizacion de servicios nuevos.
 
 - ⚠️ *Registro de cliente*: Endpoint para registrar un cliente en Orange.
 - ⚠️ *Listado de productos y servicios con su precio y caracteristicas:*  Un endpont para  los productos y servicios  que tenemos para ofrecer a nuestros clientes, como lotes, casas, limpieza de casa, etc...
