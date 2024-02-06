@@ -18,6 +18,24 @@ Para obtener una integración completa con nuestra app serán necesarios varios 
 Aquí colocar la lista de servicios que ya posee terracor.
 
 - ✅ *ObtenerVentas:* Obtienes listado de ventas segun el Codigo o Carnet digitado por el Usuario.
+
+```bash
+curl -X POST https://sistemas.com.bo:443/web_services_test/SOAP/terracor-servisofts/ws_ObtenerContratos.php \
+    -H "Content-Type: text/xml; charset=utf-8" \
+    -H "SOAPAction: https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/ws_ObtenerContratos.php/GetData.GetDataObtenerContratos" \
+    -d '<?xml version="1.0" encoding="utf-8"?>
+        <soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" 
+                       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+                       xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <soap:Body>
+            <GetData.GetDataObtenerContratos xmlns="urn:wsOrange">
+              <searchType>1</searchType>
+              <searchField>7466515</searchField>
+            </GetData.GetDataObtenerContratos>
+          </soap:Body>
+        </soap:Envelope>'
+
+```
 - ✅ *ObtenerCuotas:* Obtienes las Cuotas de una Venta especifica.
 - ✅ *ConfirmarPago:* Registra el Pago de las Cuotas seleccionadas.
 - ✅ *AnularPago:* Anula el registro de un Pago en especifico, indicando Nro de Transaccion.
