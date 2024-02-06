@@ -37,6 +37,24 @@ curl -X POST https://sistemas.com.bo:443/web_services_test/SOAP/terracor-serviso
 
 ```
 - ✅ *ObtenerCuotas:* Obtienes las Cuotas de una Venta especifica.
+```bash
+curl -X POST https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/ws_ObtenerCuotas.php/wsdl \
+    -H "Content-Type: text/xml; charset=utf-8" \
+    -H "SOAPAction: https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/ws_ObtenerCuotas.php/wsdl/GetData.GetDataObtenerCuotas" \
+    -d '<?xml version="1.0" encoding="utf-8"?>
+        <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+                       xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+                       xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" 
+                       xmlns:tns="urn:wsOrange">
+          <soap:Body>
+            <tns:GetData.GetDataObtenerCuotas>
+              <company>1</company>
+              <contractCode>8884</contractCode>
+            </tns:GetData.GetDataObtenerCuotas>
+          </soap:Body>
+        </soap:Envelope>'
+
+```
 - ✅ *ConfirmarPago:* Registra el Pago de las Cuotas seleccionadas.
 - ✅ *AnularPago:* Anula el registro de un Pago en especifico, indicando Nro de Transaccion.
 
