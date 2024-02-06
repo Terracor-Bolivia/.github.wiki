@@ -90,7 +90,27 @@ curl -X POST https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/
 ```
 
 - ✅ *AnularPago:* Anula el registro de un Pago en especifico, indicando Nro de Transaccion.
+```bash
+curl -X POST https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/ws_AnularPago.php \
+    -H "Content-Type: text/xml; charset=utf-8" \
+    -H "SOAPAction: https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/ws_AnularPago.php/GetData.GetDataAnularPago" \
+    -d '<?xml version="1.0" encoding="utf-8"?>
+        <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                       xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+                       xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+                       xmlns:tns="urn:wsOrange">
+          <soap:Body>
+            <tns:GetData.GetDataAnularPago>
+              <company>1</company>
+              <multipagoTransaction>MP123456</multipagoTransaction>
+              <comerceTransaction>CT123456</comerceTransaction>
+              <reason>Test Reason</reason>
+              <user>TestUser</user>
+            </tns:GetData.GetDataAnularPago>
+          </soap:Body>
+        </soap:Envelope>'
 
+```
 
 *Cotizacion de servicios nuevos. *
 
