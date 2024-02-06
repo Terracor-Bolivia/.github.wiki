@@ -56,6 +56,39 @@ curl -X POST https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/
 
 ```
 - ✅ *ConfirmarPago:* Registra el Pago de las Cuotas seleccionadas.
+```bash
+curl -X POST https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/ws_ConfirmarPago.php \
+    -H "Content-Type: text/xml; charset=utf-8" \
+    -H "SOAPAction: https://sistemas.com.bo/web_services_test/SOAP/terracor-servisofts/ws_ConfirmarPago.php/GetData.GetDataConfirmarPago" \
+    -d '<?xml version="1.0" encoding="utf-8"?>
+        <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                       xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+                       xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+                       xmlns:tns="urn:wsOrange">
+          <soap:Body>
+            <tns:GetData.GetDataConfirmarPago>
+              <payer>
+                <name>John Doe</name>
+                <idNumber>123456</idNumber>
+                <phone>123456789</phone>
+                <email>johndoe@example.com</email>
+              </payer>
+              <company>1</company>
+              <contractCode>8884</contractCode>
+              <paymentDetails>
+                <ItemsPayment>
+                  <feeCode>101</feeCode>
+                  <feeAmount>100.00</feeAmount>
+                </ItemsPayment>
+              </paymentDetails>
+              <transactionNumber>TX123456</transactionNumber>
+              <currency>USD</currency>
+              <exchangeRate>6.97</exchangeRate>
+            </tns:GetData.GetDataConfirmarPago>
+          </soap:Body>
+        </soap:Envelope>'
+```
+
 - ✅ *AnularPago:* Anula el registro de un Pago en especifico, indicando Nro de Transaccion.
 
 
