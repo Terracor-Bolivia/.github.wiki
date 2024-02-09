@@ -38,3 +38,14 @@ Cada uno de estos componentes es vital para el éxito de la aplicación, y su co
 |Arquitectura de Software|3 Meses|$3.500,00|
 |Desarrollo app|4 Meses|$4.000,00|
 |Integracion Qr|1 Mese|$1.000,00|
+
+## Forma de pago
+
+|Cuota|Fecha|Descripcion|monto|estado|
+|-----|-----|-----------|-----|------|
+|1| ../../.... |Inicial|$2.000,00|⚠️|
+|2| ../+1/.... |Pago 1|$2.000,00|⚠️|
+|3| ../+1/.... |Pago 2|$2.000,00|⚠️|
+|4| ../+1/.... |Pago 3|$2.000,00|⚠️|
+|5| ../+1/.... |Pago Final|$2.000,00|⚠️|
+
