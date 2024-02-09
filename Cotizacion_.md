@@ -19,7 +19,7 @@ Nos reunimos con el personal de Orange Group para verificar que se pueda realiza
 
 La implementación de una aplicación móvil requiere una inversión inicial que cubra diversos aspectos críticos para su desarrollo, diseño, y funcionalidad. A continuación, detallamos los costos asociados a cada una de estas áreas críticas:
 
-**Servicios de OrangeGroup:** Tras una exhaustiva investigación, hemos determinado que el desarrollo integral de la aplicación requiere de ciertos servicios ofrecidos por OrangeGroup. Estos servicios son esenciales para la infraestructura y el funcionamiento de la app, con un costo estimado de `$800.00 USD.`
+**Servicios de OrangeGroup:** Tras una exhaustiva investigación, hemos determinado que el desarrollo integral de la aplicación requiere de ciertos servicios ofrecidos por OrangeGroup. Estos servicios son esenciales para la infraestructura y el funcionamiento de la app, con un costo estimado.
 
 **Diseño Gráfico y de Interfaz:** La experiencia del usuario es fundamental para el éxito de la aplicación. Por ello, es imprescindible contar con un diseñador especializado en UX/UI que se encargue de crear una interfaz atractiva y funcional. Este profesional se encargará de asegurar que la app no solo sea estéticamente agradable, sino también intuitiva y fácil de usar.
 
