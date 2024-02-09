@@ -49,3 +49,4 @@ Cada uno de estos componentes es vital para el éxito de la aplicación, y su co
 |4| ../+1/.... |Pago 3|$2.000,00|⚠️|
 |5| ../+1/.... |Pago Final|$2.000,00|⚠️|
 
+Tiempo estimado 4 meses y 3 meses de soporte como garantía.
