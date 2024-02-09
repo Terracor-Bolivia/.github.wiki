@@ -6,6 +6,9 @@ Desde 1996 Terracor se especializa en ingeniería, arquitectura, construcción d
 
 Más de 30 proyectos consolidados a lo largo de 25 años de existencia, distribuidos en los 4 puntos cardinales del Departamento de Santa Cruz, les ha permitido convertirse en una de las empresas con mayor prestigio y confiabilidad, en la región y el país.
 
+
+## Investigación
+
 - La empresa Terracor adquiere el sistema de venta de lotes de la empresa [OrangeGroup](https://orangegroup.com.bo/)
 - El trato del sistema es el siguiente.
 - La empresa Terracor no es dueña del sistema, solamente paga una licencia mensual de uso.
@@ -15,10 +18,6 @@ Más de 30 proyectos consolidados a lo largo de 25 años de existencia, distribu
 
 
 Sistema Administrativo: SAS Orange Group 
-
-## Investigación
-
-Investigacion y resultados obtenidos en la misma.
 
 ### Participantes
 
