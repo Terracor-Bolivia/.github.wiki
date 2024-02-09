@@ -10,10 +10,8 @@ Más de 30 proyectos consolidados a lo largo de 25 años de existencia, distribu
 ## Investigación
 
 - La empresa Terracor adquiere el sistema de venta de lotes de la empresa [OrangeGroup](https://orangegroup.com.bo/)
-- El trato del sistema es el siguiente.
-- La empresa Terracor no es dueña del sistema, solamente paga una licencia mensual de uso.
-- Costo de la licencia: xx $us
 - El servidor en el que se encuentra alojado el sistema no es de Terracor, es un servidor de OrangeGroup por lo cual nadie puede acceder a el.
+
 
 
 
