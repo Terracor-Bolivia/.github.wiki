@@ -50,3 +50,5 @@ Cada uno de estos componentes es vital para el éxito de la aplicación, y su co
 |5| ../+1/.... |Pago Final|$2.000,00|⚠️|
 
 Tiempo estimado 4 meses y 3 meses de soporte como garantía.
+
+´Las imagenes anteriores no son la versión final de la APP, esto será mejorado y adaptado segun requerimientos del cliente luego de iniciar el proyecto´
