@@ -2,7 +2,9 @@
 
 ## Introducción
 
-La empresa Terracor bla bla bla
+Desde 1996 Terracor se especializa en ingeniería, arquitectura, construcción de viviendas, edificios de departamentos, urbanizaciones, venta de inmuebles y terrenos.
+
+Más de 30 proyectos consolidados a lo largo de 25 años de existencia, distribuidos en los 4 puntos cardinales del Departamento de Santa Cruz, les ha permitido convertirse en una de las empresas con mayor prestigio y confiabilidad, en la región y el país.
 
 - La empresa Terracor adquiere el sistema de venta de lotes de la empresa [OrangeGroup](https://orangegroup.com.bo/)
 - El trato del sistema es el siguiente.
