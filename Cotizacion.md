@@ -80,11 +80,11 @@ Cotizacion de servicios nuevos.
 
 Respuesta Orange
 
-1.- Registro de clientes
-2.- Listado de terrenos
-3.- Compra de terreno
-4.- Listado de tipo producto
-5.- Registro de  producto 
+- Registro de clientes
+- Listado de terrenos
+- Compra de terreno
+- Listado de tipo producto
+- Registro de  producto 
 -------------------------------------
 Costo: 800 USD
 Fecha Entrega: 22-23 Febrero
