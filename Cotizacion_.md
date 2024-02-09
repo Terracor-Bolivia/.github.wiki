@@ -36,8 +36,8 @@ Cada uno de estos componentes es vital para el éxito de la aplicación, y su co
 |Diseño Gráfico|3 Meses|$1.500,00|
 |Arquitectura de Software|3 Meses|$3.500,00|
 |OrangeGroup|1 Mes|$800,00|
-|Desarrollo app|4 Meses|$4.000,00|
-|Integracion Qr|1 Mese|$1.000,00|
+|Desarrollo app|4 Mes|$4.000,00|
+|Integracion Qr (1% por transacción)|1 Mes|$1.000,00|
 
 ## Forma de pago
 
