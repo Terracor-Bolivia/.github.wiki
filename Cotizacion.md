@@ -57,5 +57,10 @@ Investigacion y resultados obtenidos en la misma.
 
 Para la maqueta en linea sigue el siguiente link a [figma](https://www.figma.com/file/JN0jsdO9thzC03C1O1L0DA/Terracor?type=design&node-id=22-122&mode=design&t=ru82BWvoPgVRI3bi-0)
 
+## Características de aplicación
+
+### Ingreso a la app.
+Al abrir la aplicación, los usuarios son recibidos por una pantalla de inicio (splash screen) que generalmente muestra el logo o el nombre de la app. Esta pantalla sirve como una introducción visual mientras se cargan los recursos necesarios para la aplicación. El splash screen suele ser minimalista y está diseñado para mantener la atención del usuario durante el breve tiempo de carga.
+
 
 
