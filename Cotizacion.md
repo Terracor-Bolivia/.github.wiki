@@ -21,12 +21,12 @@ Sistema Administrativo: SAS Orange Group
 
 |Cargo|Nombre|Telefono|Email|
 |------|------|------|------|
-|Dueño|Carlos Terrazas|+59172150638|calberto.terrazas@terracor.com.bo|
-|Encargado de sistemas|Ruddy Vargas|+59176656009|sistemas@terracor.com.bo|
+|Terracor Dueño|Carlos Terrazas|+59172150638|calberto.terrazas@terracor.com.bo|
+|Terracor encargado de sistemas|Ruddy Vargas|+59176656009|sistemas@terracor.com.bo|
 |Encargado de orange|Jhoel|+59175616697|jhoel@orangegroup.com.bo|
-|Encargado|Marco|+59162036685|S/A|
-|TI|Ricardo Paz Demiquel|+59175395848|rickypazd@icloud.com|
-|TI|Roy Ruddy Paz Demiquel|+59175666929|ruddypazd@gmail.com|
+|Encargado de orange|Marco|+59162036685|S/A|
+|Servisofts|Ricardo Paz Demiquel|+59175395848|rickypazd@icloud.com|
+|Servisofts|Roy Ruddy Paz Demiquel|+59175666929|ruddypazd@gmail.com|
 
 
 ### 11/01/2024
